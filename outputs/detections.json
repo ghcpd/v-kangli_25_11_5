@@ -1,0 +1,131 @@
+[
+  {
+    "image_id": "image.png",
+    "detections": [
+      {
+        "x_min": 176,
+        "y_min": 41,
+        "x_max": 232,
+        "y_max": 207,
+        "confidence": 0.9994
+      },
+      {
+        "x_min": 22,
+        "y_min": 43,
+        "x_max": 96,
+        "y_max": 207,
+        "confidence": 0.999
+      },
+      {
+        "x_min": 221,
+        "y_min": 50,
+        "x_max": 259,
+        "y_max": 202,
+        "confidence": 0.9987
+      },
+      {
+        "x_min": 90,
+        "y_min": 22,
+        "x_max": 171,
+        "y_max": 209,
+        "confidence": 0.9982
+      },
+      {
+        "x_min": 2,
+        "y_min": 59,
+        "x_max": 31,
+        "y_max": 191,
+        "confidence": 0.9787
+      },
+      {
+        "x_min": 0,
+        "y_min": 60,
+        "x_max": 17,
+        "y_max": 192,
+        "confidence": 0.9391
+      },
+      {
+        "x_min": 16,
+        "y_min": 53,
+        "x_max": 51,
+        "y_max": 191,
+        "confidence": 0.9036
+      },
+      {
+        "x_min": 21,
+        "y_min": 53,
+        "x_max": 38,
+        "y_max": 69,
+        "confidence": 0.7034
+      },
+      {
+        "x_min": 147,
+        "y_min": 54,
+        "x_max": 167,
+        "y_max": 73,
+        "confidence": 0.6878
+      },
+      {
+        "x_min": 0,
+        "y_min": 60,
+        "x_max": 18,
+        "y_max": 89,
+        "confidence": 0.5914
+      },
+      {
+        "x_min": 219,
+        "y_min": 68,
+        "x_max": 227,
+        "y_max": 83,
+        "confidence": 0.4394
+      },
+      {
+        "x_min": 18,
+        "y_min": 53,
+        "x_max": 50,
+        "y_max": 119,
+        "confidence": 0.4185
+      },
+      {
+        "x_min": 159,
+        "y_min": 105,
+        "x_max": 179,
+        "y_max": 165,
+        "confidence": 0.3617
+      },
+      {
+        "x_min": 0,
+        "y_min": 63,
+        "x_max": 19,
+        "y_max": 120,
+        "confidence": 0.3369
+      }
+    ]
+  },
+  {
+    "image_id": "image1.png",
+    "detections": [
+      {
+        "x_min": 25,
+        "y_min": 83,
+        "x_max": 96,
+        "y_max": 241,
+        "confidence": 0.9997
+      },
+      {
+        "x_min": 108,
+        "y_min": 83,
+        "x_max": 175,
+        "y_max": 239,
+        "confidence": 0.9995
+      },
+      {
+        "x_min": 85,
+        "y_min": 148,
+        "x_max": 108,
+        "y_max": 218,
+        "confidence": 0.9988
+      }
+    ]
+  }
+]
