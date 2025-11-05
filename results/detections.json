@@ -1,0 +1,33 @@
+[
+  {
+    "image_id": "image.png",
+    "detections": [
+      {
+        "x_min": 0,
+        "y_min": 27,
+        "x_max": 74,
+        "y_max": 211,
+        "confidence": 1.0
+      }
+    ]
+  },
+  {
+    "image_id": "image1.png",
+    "detections": [
+      {
+        "x_min": 10,
+        "y_min": 72,
+        "x_max": 108,
+        "y_max": 268,
+        "confidence": 1.0
+      },
+      {
+        "x_min": 102,
+        "y_min": 71,
+        "x_max": 194,
+        "y_max": 255,
+        "confidence": 0.6885
+      }
+    ]
+  }
+]

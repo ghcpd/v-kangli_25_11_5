@@ -1,0 +1,6 @@
+opencv-python>=4.5.5
+numpy
+
+# Optional: to use YOLOv8 instead of the default OpenCV HOG detector, install
+# ultralytics and its dependencies. Note this requires torch and may be heavy:
+# ultralytics==8.0.160
