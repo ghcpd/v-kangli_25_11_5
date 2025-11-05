@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "timestamp": "2025-11-05T16:33:43.414301",
+    "model": "YOLOv8m",
+    "confidence_threshold": 0.5
+  },
+  "results": [
+    {
+      "image_id": "image.png",
+      "image_path": "images\\image.png",
+      "detections": [
+        {
+          "x_min": 93,
+          "y_min": 25,
+          "x_max": 173,
+          "y_max": 209,
+          "confidence": 0.9229
+        },
+        {
+          "x_min": 214,
+          "y_min": 52,
+          "x_max": 260,
+          "y_max": 202,
+          "confidence": 0.9044
+        },
+        {
+          "x_min": 176,
+          "y_min": 39,
+          "x_max": 230,
+          "y_max": 209,
+          "confidence": 0.8862
+        },
+        {
+          "x_min": 20,
+          "y_min": 45,
+          "x_max": 96,
+          "y_max": 209,
+          "confidence": 0.8823
+        },
+        {
+          "x_min": 0,
+          "y_min": 61,
+          "x_max": 31,
+          "y_max": 193,
+          "confidence": 0.77
+        },
+        {
+          "x_min": 19,
+          "y_min": 54,
+          "x_max": 53,
+          "y_max": 195,
+          "confidence": 0.576
+        }
+      ],
+      "success": true,
+      "error": null
+    },
+    {
+      "image_id": "image1.png",
+      "image_path": "images\\image1.png",
+      "detections": [
+        {
+          "x_min": 26,
+          "y_min": 86,
+          "x_max": 94,
+          "y_max": 243,
+          "confidence": 0.9297
+        },
+        {
+          "x_min": 105,
+          "y_min": 82,
+          "x_max": 176,
+          "y_max": 242,
+          "confidence": 0.9237
+        },
+        {
+          "x_min": 85,
+          "y_min": 141,
+          "x_max": 112,
+          "y_max": 219,
+          "confidence": 0.8319
+        }
+      ],
+      "success": true,
+      "error": null
+    }
+  ],
+  "statistics": {
+    "total_images_processed": 2,
+    "total_detections": 9,
+    "average_detections_per_image": 4.5,
+    "average_confidence": 0.8475,
+    "failed_images": 0
+  }
+}
